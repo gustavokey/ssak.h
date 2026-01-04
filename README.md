@@ -1,6 +1,6 @@
 # strings.h
 
-Convenient strings in C without 'String' object.
+Ergonomic C strings manipulation. Format, Slice and Jump with ease.
 
 ## Example
 ```
