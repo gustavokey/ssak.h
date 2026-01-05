@@ -12,8 +12,7 @@ int main(void)
   printf("\n");
 
   {
-    function = string_jump_over(source, "extern inline void string_pop_pro"); // @Note Skip declaration
-    function = string_jump_to(function, "extern inline void string_pop_pro"); // @Note Go to definition
+    function = string_jump_to(source, "extern inline void string_pop_pro("); // @Note Go to definition
     function = string_slice("%.*s", function, "\n}");
 
     printf("0 : %s\n", function);
@@ -22,8 +21,7 @@ int main(void)
   printf("\n..................................................................................\n\n");
 
   {
-    function = string_jump_over(source, "extern inline char *string_jump_to");
-    function = string_jump_to(function, "extern inline char *string_jump_to");
+    function = string_jump_to(source, "extern inline char *string_jump_to(");
     function = string_slice("%.*s", function, "\n}");
 
     printf("1 : %s\n", function);
@@ -32,8 +30,7 @@ int main(void)
   printf("\n..................................................................................\n\n");
 
   {
-    function = string_jump_over(source, "extern inline char *string_rot13");
-    function = string_jump_to(function, "extern inline char *string_rot13");
+    function = string_jump_to(source, "extern inline char *string_rot13(");
     function = string_slice("%.*s", function, "\n}");
 
     printf("2 : %s\n", function);
@@ -41,7 +38,7 @@ int main(void)
 
   printf("\n");
 
-  string_free();
+  string_release();
 
   return 0;
 }

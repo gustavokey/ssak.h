@@ -5,6 +5,9 @@ Ergonomic C strings manipulation. Format, Slice and Jump with ease.
 ## Example
 ```
   ...
+#define SSAK_IMPLEMENTATION
+#include "ssak.h"
+  ...
 
   {
     function = string_jump_over(source, "extern inline void string_pop_pro"); // @Note Skip declaration
