@@ -101,21 +101,26 @@ int main(void)
 {
   printf("\n");
 
-  printf("Test 00 .........................................................\n");
-  printf("Time: Free all at once (100)     | %.6fs\n", Test00(100));
-  printf("Time: Free all at once (1000)    | %.6fs\n", Test00(1000));
-  printf("Time: Free all at once (10000)   | %.6fs\n", Test00(10000));
-  printf("Time: Free all at once (100000)  | %.6fs\n", Test00(100000));
-  printf("Time: Free all at once (1000000) | %.6fs\n", Test00(1000000));
+  printf("Release ........................\n");
+  printf("Count: 100     | Time: %.6fs\n", Test00(100));
+  printf("Count: 1000    | Time: %.6fs\n", Test00(1000));
+  printf("Count: 10000   | Time: %.6fs\n", Test00(10000));
+  printf("Count: 100000  | Time: %.6fs\n", Test00(100000));
+  printf("Count: 1000000 | Time: %.6fs\n", Test00(1000000));
+
 
   printf("\n");
 
-  printf("Test 01 .........................................................\n");
-  printf("Time: Pop after use    (100)     | %.6fs\n", Test01(100));
-  printf("Time: Pop after use    (1000)    | %.6fs\n", Test01(1000));
-  printf("Time: Pop after use    (10000)   | %.6fs\n", Test01(10000));
-  printf("Time: Pop after use    (100000)  | %.6fs\n", Test01(100000));
-  printf("Time: Pop after use    (1000000) | %.6fs\n", Test01(1000000));
+  printf("Pop ............................\n");
+  printf("Count:     100 | Time: %.6fs\n", Test01(100));
+  printf("Count:    1000 | Time: %.6fs\n", Test01(1000));
+  printf("Count:   10000 | Time: %.6fs\n", Test01(10000));
+  printf("Count:  100000 | Time: %.6fs\n", Test01(100000));
+  printf("Count: 1000000 | Time: %.6fs\n", Test01(1000000));
+
+  printf("\n");
+
+  printf("Memory leaks: %ld\n", string_memory_leaks());
 
   printf("\n");
 
