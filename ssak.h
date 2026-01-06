@@ -285,13 +285,6 @@ extern inline char *string_remove(char *data, const char *pattern[])
   return data;
 }
 
-extern inline char *string_replace(char *data, const char *pattern[])
-{
-  // Hello World. -> Goodbye World!
-
-  return data;
-}
-
 // Source: https://hea-www.harvard.edu/~fine/Tech/rot13.html
 extern inline char *string_rot13(char *decoded, size_t size)
 {
