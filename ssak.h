@@ -373,7 +373,7 @@ extern inline void string_free(void *ptr)
 
 extern inline size_t string_memory_leaks(void)
 {
-  return ____internal_memory_alloc_count - ____internal_memory_alloc_count;
+  return ____internal_memory_alloc_count - ____internal_memory_freed_count;
 }
 #endif // SSAK_IMPLEMENTATION
 #endif // SSAK_H_INCLUDE
